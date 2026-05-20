@@ -1,0 +1,28 @@
+/* ---- Validation Badge ---- */
+.validation-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.validation-badge--valid {
+  color: var(--success);
+  background: rgba(0, 210, 160, 0.1);
+}
+
+.validation-badge--invalid {
+  color: var(--danger);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.validation-badge__icon {
+  font-size: 12px;
+}
+
+.validation-badge__label {
+  white-space: nowrap;
+}
